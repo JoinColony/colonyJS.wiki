@@ -1,1 +1,2 @@
-Welcome to the colonyJS wiki!
+### Table of Contents
+* [Publishing Releases](https://github.com/JoinColony/colonyJS/wiki/Publishing-Releases)
