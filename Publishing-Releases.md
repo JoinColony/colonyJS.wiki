@@ -11,6 +11,10 @@ Official releases from the `master` branch:
   * Review changes
   * Add missing items
   * Update version title
+* Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
+  * Select new tag
+  * Create release
+  * Add changelog
 
 Alpha releases from the `develop` branch:
 
@@ -25,3 +29,7 @@ Alpha releases from the `develop` branch:
   * Review changes
   * Add missing items
   * Update version title
+* Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
+  * Select new tag
+  * Create release
+  * Add changelog
