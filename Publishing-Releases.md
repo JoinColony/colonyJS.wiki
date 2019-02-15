@@ -1,7 +1,7 @@
-Official releases from the `master` branch:
+Official releases:
 
-* Switch to `master` branch
-* Pull `master` from `origin`
+* Switch to `develop` branch
+* Pull `develop` from `origin`
 * Run `yarn lerna run build`
 * Run `yarn lerna publish`
   * Select new version
@@ -15,8 +15,9 @@ Official releases from the `master` branch:
   * Select new tag
   * Create release
   * Add changelog
+* Merge `develop` into `master`
 
-Alpha releases from the `develop` branch:
+Unofficial releases:
 
 * Switch to `develop` branch
 * Pull `develop` from `origin`
