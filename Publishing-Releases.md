@@ -12,6 +12,7 @@ Official releases:
   * Create release
   * Add changelog
 * Merge `develop` into `master`
+  * Use version as PR title
 
 Unofficial releases:
 
