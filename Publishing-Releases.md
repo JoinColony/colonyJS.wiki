@@ -14,7 +14,7 @@ Official releases:
   * Select new tag
   * Create release with latest changelog
 * Merge `develop` into `master`
-  * Use version as PR title
+  * Use version as pull request title
 
 Unofficial releases:
 
