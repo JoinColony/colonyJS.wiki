@@ -3,7 +3,7 @@ Official releases:
 * Checkout `develop` branch
 * Pull `develop` from `origin`
 * Update changelog version
-  * Change `next` to version
+  * Change `next` to version name
   * Commit change and push to `develop`
 * Run `yarn build`
 * Run `yarn lerna publish`
@@ -20,9 +20,6 @@ Unofficial releases:
 
 * Checkout `develop` branch
 * Pull `develop` from `origin`
-* Update changelog version
-  * Change `next` to version
-  * Commit change and push to `develop`
 * Run `yarn build`
 * Run `yarn lerna publish`
   * Select new version (use custom with a `beta` tag)
