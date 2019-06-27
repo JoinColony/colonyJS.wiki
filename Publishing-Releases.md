@@ -7,10 +7,6 @@ Official releases:
   * Select new version
   * Review changes
   * Confirm publish
-* Update changelog
-  * Review changes
-  * Add missing items
-  * Update version title
 * Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
   * Select new tag
   * Create release
@@ -23,13 +19,9 @@ Unofficial releases:
 * Pull `develop` from `origin`
 * Run `yarn build`
 * Run `yarn lerna publish`
-  * Select new version (use `alpha` release)
+  * Select new version (use `beta` release)
   * Review changes
   * Confirm publish
-* Update changelog
-  * Review changes
-  * Add missing items
-  * Update version title
 * Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
   * Select new tag
   * Create release
