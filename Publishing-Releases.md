@@ -9,8 +9,7 @@ Official releases:
   * Confirm publish
 * Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
   * Select new tag
-  * Create release
-  * Add changelog
+  * Create release with latest changelog
 * Merge `develop` into `master`
   * Use version as PR title
 
@@ -25,5 +24,4 @@ Unofficial releases:
   * Confirm publish
 * Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
   * Select new tag
-  * Create release
-  * Add changelog
+  * Create release with latest changelog
