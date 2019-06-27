@@ -19,7 +19,7 @@ Unofficial releases:
 * Pull `develop` from `origin`
 * Run `yarn build`
 * Run `yarn lerna publish`
-  * Select new version (use custom with `beta` release name)
+  * Select new version (use custom with a `beta` tag)
   * Review changes
   * Confirm publish
 * Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
