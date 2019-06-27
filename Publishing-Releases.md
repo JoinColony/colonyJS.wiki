@@ -2,7 +2,7 @@ Official releases:
 
 * Switch to `develop` branch
 * Pull `develop` from `origin`
-* Run `yarn lerna run build`
+* Run `yarn build`
 * Run `yarn lerna publish`
   * Select new version
   * Review changes
@@ -21,7 +21,7 @@ Unofficial releases:
 
 * Switch to `develop` branch
 * Pull `develop` from `origin`
-* Run `yarn lerna run build`
+* Run `yarn build`
 * Run `yarn lerna publish`
   * Select new version (use `alpha` release)
   * Review changes
