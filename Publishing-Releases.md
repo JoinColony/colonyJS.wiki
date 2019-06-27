@@ -6,7 +6,7 @@ Official releases:
   * Change `next` to version name
   * Commit change and push to `develop`
 * Run `yarn build`
-* _You may need to bump `beta` package versions and commit
+* _You may need to bump `beta` package versions and commit changes_
 * Run `yarn lerna publish`
   * Select new version
   * Review changes
