@@ -1,6 +1,6 @@
 Official releases:
 
-* Switch to `develop` branch
+* Checkout `develop` branch
 * Pull `develop` from `origin`
 * Run `yarn build`
 * Run `yarn lerna publish`
@@ -15,7 +15,7 @@ Official releases:
 
 Unofficial releases:
 
-* Switch to `develop` branch
+* Checkout `develop` branch
 * Pull `develop` from `origin`
 * Run `yarn build`
 * Run `yarn lerna publish`
