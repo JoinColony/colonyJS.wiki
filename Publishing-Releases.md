@@ -26,6 +26,3 @@ Unofficial releases:
   * Select new version (use custom with a `beta` tag)
   * Review changes
   * Confirm publish
-* Update GitHub [Releases](https://github.com/JoinColony/colonyJS/releases)
-  * Select new tag
-  * Create release with latest changelog
